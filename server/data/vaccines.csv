@@ -1,0 +1,7 @@
+vaccine_id,region,country,brand,year,units_sold,revenue,avg_price_usd
+1,Asia,India,BrandA,2021,100000,5000000,50
+2,Asia,India,BrandA,2022,120000,6600000,55
+3,Europe,Germany,BrandB,2021,80000,4800000,60
+4,Europe,France,BrandC,2022,60000,3600000,60
+5,North America,USA,BrandA,2021,150000,9000000,60
+6,North America,USA,BrandD,2023,130000,7800000,60
