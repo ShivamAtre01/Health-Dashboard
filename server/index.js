@@ -1,15 +1,16 @@
 const express = require('express');
 const cors = require('cors');
-const vaccineRoutes = require('./routes/vaccineRoutes');
+const vaccineRoutes = require('./routes/vaccineRoutes');  // ✅ correct path
 
 const app = express();
+
 app.use(cors());
 app.use(express.json());
 
-// ✅ Register your API routes
+// ✅ Register routes
 app.use('/api', vaccineRoutes);
 
-// ✅ Optional: Root message
+// ✅ Root test route
 app.get('/', (req, res) => {
   res.send('✅ Health Dashboard API is running successfully! Use /api/vaccines or /api/summary');
 });
