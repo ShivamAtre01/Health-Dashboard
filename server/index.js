@@ -6,11 +6,12 @@ const app = express();
 app.use(cors());
 app.use(express.json());
 
+// ✅ Register your API routes
 app.use('/api', vaccineRoutes);
 
-// ✅ Add a root test route
+// ✅ Optional: Root message
 app.get('/', (req, res) => {
-  res.send('✅ Health Dashboard API is running successfully!');
+  res.send('✅ Health Dashboard API is running successfully! Use /api/vaccines or /api/summary');
 });
 
 const PORT = process.env.PORT || 3001;
